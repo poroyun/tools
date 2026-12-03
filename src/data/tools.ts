@@ -2,7 +2,7 @@ import type { Props as Tool } from '../components/ToolCard.astro';
 
 export const tools = [
   {
-    title: '특수문자 모음',
+    title: '이모지·특수문자 모음',
     description: '이모지와 이모티콘을 검색하고 간편하게 복사하세요.',
     href: '/characters/',
     icon: '☺',
